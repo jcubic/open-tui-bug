@@ -1,0 +1,20 @@
+{
+  "name": "open-tui-bug",
+  "version": "1.0.0",
+  "description": "Minimal reproduction of OpenTUI testRender bug with useTerminalDimensions",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.tsx",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.74",
+    "@opentui/react": "^0.1.74",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
